@@ -1,20 +1,49 @@
-<h1 align="center">Hi, I'm Sagar Ashok Kadam</h1>
-<h3 align="center">A passionate AI Full-Stack Engineer building intelligent web applications.</h3>
-
-- 🔭 I’m currently working on [Mock AI Interview Platform](https://interviewai-web-h2ht.onrender.com/)
-
-- 👨‍💻 All of my projects are available at [https://portfolio-jade-eight-pyn4apc8bf.vercel.app/](https://portfolio-jade-eight-pyn4apc8bf.vercel.app/)
-
-- 💬 Ask me about **The MERN stack, LangChain, RAG, and building full-stack AI applications.**
-
-- 📫 How to reach me **sagarkadam8081@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1jE_ckyuCVnSCWA-JZFTPAPkIrn8UuQev/view?usp=sharing](https://drive.google.com/file/d/1jE_ckyuCVnSCWA-JZFTPAPkIrn8UuQev/view?usp=sharing)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <a href="https://sagarkadam.in"><img src="img/sagar-kadam.webp" width="100%" alt="Sagar Kadam, AI full stack engineer in Pune. sagarkadam.in"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+# Sagar Kadam
 
+I’m an AI full stack engineer in Pune, India. I design products, build them, put them live and keep them running. Right now I lead six of them at [Think Health](https://www.thinkhealth.in).
+
+You can see and try everything at **[sagarkadam.in](https://sagarkadam.in)**.
+
+## What I built
+
+Click one to open it.
+
+<p align="center">
+  <a href="https://gatesmartx.com"><img src="img/gatesmartx.webp" width="49%" alt="GateSmartX, visitor check-in for hotel gates"></a>
+  <a href="https://aedsmartx.com"><img src="img/aedsmartx.webp" width="49%" alt="AED SmartX, keeps a company’s defibrillators ready"></a>
+  <a href="https://www.thinkhealth.in/solutions"><img src="img/actionreadyx.webp" width="49%" alt="ActionReadyX, gets everyone out when the alarm goes off"></a>
+  <a href="https://inspector.aedsmartx.com"><img src="img/aed-inspect.webp" width="49%" alt="AED Inspect, AI that checks a defibrillator by photo"></a>
+  <a href="https://www.thinkhealth.in"><img src="img/thinkhealth.webp" width="49%" alt="thinkhealth.in, the company’s website, rebuilt from zero"></a>
+  <a href="https://witty-grass-0d70a0a10.6.azurestaticapps.net/"><img src="img/calliq.webp" width="49%" alt="Call IQ, AI that reads your sales calls for you"></a>
+  <a href="https://sagarkadam.in/#work"><img src="img/cprseekho.webp" width="49%" alt="CPRSeekho, learn CPR on your phone. Launching soon"></a>
+  <a href="https://interviewai-web-h2ht.onrender.com"><img src="img/interview.webp" width="49%" alt="AI Mock Interview, practise a job interview with an AI"></a>
+</p>
+
+- **GateSmartX** replaced the paper register at 10 five-star hotels.
+- **AED SmartX** has more than 5,000 accounts.
+- **thinkhealth.in** took 13 seconds to open on a phone. Now it takes under 2.
+
+## What I work with
+
+| | |
+| :-- | :-- |
+| **AI agents** | LangGraph, LangChain, MCP, Langfuse. When it matters, a person says yes first. |
+| **RAG** | LlamaIndex, pgvector, Pinecone, Chroma. It answers from your documents and shows where it looked. |
+| **Models** | Claude, Gemini, OpenAI, and Llama, Qwen or Mistral on your own machine with Ollama. |
+| **The app** | React, Next.js, Node.js, Express, MongoDB, TypeScript. |
+| **Keeping it live** | Vercel, Azure, Render, and tests that run on every push. |
+
+## Code you can read
+
+My company work is private. These are my own.
+
+- **[AI Mock Interview](https://github.com/sagarkadam7/mock-interview-ai)**: paste in a job description, answer out loud, get a score and a report. React, Express, MongoDB, Gemini.
+- **[React Commerce](https://github.com/sagarkadam7/React-commerce)**: a small shop with search, sorting and a cart that remembers you. React and MUI.
+
+## Talk to me
+
+[sagarkadam.in](https://sagarkadam.in) · [LinkedIn](https://www.linkedin.com/in/sagar-kadam-engineer7) · [sagarkadam8081@gmail.com](mailto:sagarkadam8081@gmail.com)
